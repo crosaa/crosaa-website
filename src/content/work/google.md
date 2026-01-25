@@ -1,8 +1,14 @@
 ---
-company: "Google"
-role: "Staff Software Engineer"
-dateStart: "11/27/2022"
-dateEnd: "Current"
+company: "LINKE Lab, USTC"
+role: "Research Assistant"
+dateStart: "2025-5-1"
+dateEnd: "Present"
 ---
 
-Sit amet consectetur adipisicing elit. Iure illo neque tempora, voluptatem est quaerat voluptas praesentium ipsa dolorem dignissimos nulla ratione distinctio quae maiores eligendi nostrum? Quibusdam, debitis voluptatum, lorem ipsum dolor.
+**Project: Passive Tag for Integrated Sensing and Communication (ISAC) Based on FMCW Radar**
+
+Designing a radar perception algorithm chain for high-precision spatial localization.
+
+* **Algorithm Design:** Leveraging machine learning techniques for tracking drone targets, including chirp signal configuration and advanced signal processing pipelines.
+* **Optimization:** Focusing on optimizing radar algorithms and processing signal sequences for high-precision trajectory tracking.
+* **Context:** Lab for Intelligent Networking and Knowledge Engineering.

@@ -1,62 +1,14 @@
 ---
-title: "Projects Collection"
-description: "How to add projects to your portfolio."
-date: "Mar 20 2024"
+title: "LINKE Lab, USTC"
+description: " Passive Tag for Integrated Sensing and Communication (ISAC) Based on FMCW Radar"
+date: "Mar 1 2025"
 ---
 
-The `projects` collections is found in `src/content/projects`.
 
-Working with the `projects` collection:
+**Project: Passive Tag for Integrated Sensing and Communication (ISAC) Based on FMCW Radar**
 
-```
-📁 /src/content/projects
-└── 📁 project-1
-      └── 📄 index.md
-└── 📁 projects-2
-      └── 📄 index.mdx
-```
+Designing a radar perception algorithm chain for high-precision spatial localization.
 
-In the above example, two static pages will be generated, based on the existence of a classic markdown `.md` file or a jsx compatible markdown `.mdx` file. The folder name represents the slug:
-
-- `https://example.com/projects/project-1`
-- `https://example.com/projects/project-2`
-
-
-All content must be preceded by required metadata in the markdown file in `yaml` format, and be enclosed by triple dashes. --- ---
-
-```mdx
----
-title: "My awesome project"
-description: "A description of my project."
-date: "Mar 22 2024"
-draft: false
----
-```
-
-Metadata fields
-
-| Field       | Req | Type    | Remarks                                          |
-| :---------- | :-- | :------ | :----------------------------------------------- |
-| title       | Yes | string  | Title of the content. Used in SEO and RSS.       |
-| description | Yes | string  | Description of the content. Used in SEO and RSS. |
-| date        | Yes | string  | Must be a valid date string (able to be parsed). |
-| draft       | No  | boolean | draft: true, content will not be published.      |
-| demoURL     | No  | string  | Link to live project demo, if applicable.        |
-| repoURL     | No  | string  | Link to project repo, if applicable.             |
-
-All that's left to do is write your content under the metadata.
-
-```mdx
----
-title: "My awesome project"
-description: "A description of my project."
-date: "Mar 22 2024"
-draft: false
----
-
-### Woot
-
-This is a paragraph about my project.
-```
-
-🎉 Congrats, you are now a blogger, _and_ developer.
+* **Algorithm Design:** Leveraging machine learning techniques for tracking drone targets, including chirp signal configuration and advanced signal processing pipelines.
+* **Optimization:** Focusing on optimizing radar algorithms and processing signal sequences for high-precision trajectory tracking.
+* **Context:** Lab for Intelligent Networking and Knowledge Engineering.

@@ -1,8 +1,15 @@
 ---
-company: "Apple"
-role: "Software Engineer"
-dateStart: "01/01/2020"
-dateEnd: "11/27/2022"
+company: "USTC (Supervised by Prof. Zhaofeng Su)"
+role: "Core Researcher"
+dateStart: "2025-10-1"
+dateEnd: null
 ---
 
-Voluptatem est quaerat voluptas praesentium ipsa dolorem dignissimos nulla ratione distinctio quae maiores eligendi nostrum? Quibusdam, debitis voluptatum, lorem ipsum dolor. Sit amet consectetur adipisicing elit. Iure illo neque tempora.
+**Project: Generalization Capability and Information Bottleneck Optimization for Quantum Kernel Methods**
+
+Exploring the intersection of Quantum Information Bottleneck (QIB) theory and Machine Learning generalization bounds.
+
+* **Kernel Construction:** Exploring embedding-based methods (e.g., Havlíček map) and measurement-based approaches to construct robust quantum kernels.
+* **Information Theory:** Utilizing **Quantum Mutual Information (QMI)** to quantify redundant information and analyze its impact on generalization error bounds.
+* **Optimization:** Incorporating the QIB principle to address the "excessive expressiveness" issue.
+* **Outcome:** Created projected kernels with structural bottlenecks, employing active dimensionality reduction to enhance performance on unseen data.
