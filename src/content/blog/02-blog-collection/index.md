@@ -1,5 +1,5 @@
 ---
-title: "Hefei National Laboratory "
+title: "Hefei National Laboratory (ongoing)"
 description: "Estimation and Average Error Scaling in Quantum Metrology"
 date: "Sept 1 2025"
 ---

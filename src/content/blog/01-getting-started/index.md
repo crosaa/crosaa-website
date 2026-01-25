@@ -1,5 +1,5 @@
 ---
-title: "USTC (Supervised by Prof. Zhaofeng Su)"
+title: "USTC (Supervised by Prof. Zhaofeng Su)(ongoing)"
 description: "Generalization Capability and Information Bottleneck Optimization for Quantum Kernel Methods."
 date: "Oct 1 2025"
 ---
