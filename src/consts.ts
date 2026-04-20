@@ -28,9 +28,4 @@ export const PROJECTS: Metadata = {
   DESCRIPTION: "A collection of my projects, with links to repositories and demos.",
 };
 
-export const SOCIALS: Socials = [
-  { 
-    NAME: "github",
-    HREF: "https://github.com/markhorn-dev"
-  }
-];
+export const SOCIALS: Socials = [];
