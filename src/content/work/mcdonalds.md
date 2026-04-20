@@ -1,5 +1,5 @@
 ---
-company: "Xi'an Jiaotong University"
+company: "HPLC Analysis via Deep Learning"
 role: "Research Executor"
 dateStart: "2024-9-1"
 dateEnd: "Present"

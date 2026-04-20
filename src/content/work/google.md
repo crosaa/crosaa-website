@@ -1,5 +1,5 @@
 ---
-company: "LINKE Lab, USTC"
+company: "Radar Perception & ISAC Research"
 role: "Research Assistant"
 dateStart: "2025-5-1"
 dateEnd: "Present"
@@ -11,4 +11,4 @@ Designing a radar perception algorithm chain for high-precision spatial localiza
 
 * **Algorithm Design:** Leveraging machine learning techniques for tracking drone targets, including chirp signal configuration and advanced signal processing pipelines.
 * **Optimization:** Focusing on optimizing radar algorithms and processing signal sequences for high-precision trajectory tracking.
-* **Context:** Lab for Intelligent Networking and Knowledge Engineering.
+* **Context:** Research on intelligent networking and sensing.

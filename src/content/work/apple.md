@@ -1,5 +1,5 @@
 ---
-company: "USTC (Supervised by Prof. Zhaofeng Su)"
+company: "Quantum Kernel Methods Research"
 role: "Core Researcher"
 dateStart: "2025-10-1"
 dateEnd: null

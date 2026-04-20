@@ -1,5 +1,5 @@
 ---
-company: "Hefei National Laboratory (Supervised by Prof. Wei Xie)"
+company: "Quantum Metrology Research"
 role: "Core Researcher"
 dateStart: "2025-9-1"
 dateEnd: "Present"

@@ -49,16 +49,20 @@ const work = await Promise.all(
       <section>
         <article class="space-y-4">
           <p class="animate">
-            I'm Zhuo Cui, an undergraduate student majoring in Computer Science at the University of Science and Technology of China (USTC).
+            I'm Zhuo Cui, a researcher in computer science with a primary interest in <strong>compiler optimization</strong>.
           </p>
           <p class="animate">
-  My background is rooted in rigorous algorithmic training (NOIP First Prize), but my focus has shifted to the physical limits of computation. Realizing that classical bits are hitting a physical ceiling, I transitioned to quantum computing not as an alternative, but as a necessary paradigm revolution.<br><br>
-  
-  After extensive theoretical training under the USTC Quantum Computing Talent Program, I am now translating theory into research. My current work centers on:<br><br>
-  
-  Quantum Metrology: Utilizing quantum coherence to break classical limits, with a focus on complexity analysis.<br><br>
-  
-  Quantum Machine Learning (QML): Leveraging my computer science background to explore Quantum Kernel Methods, specifically analyzing generalization error and inductive bias.<br><br>
+  My work focuses on how compilers reason about programs and turn them into efficient code. I'm especially drawn to the interplay between program analysis, intermediate representations, and the performance characteristics of modern hardware — the design space where a carefully chosen transformation can change the shape of a program's runtime behavior.<br><br>
+
+  Current directions:<br><br>
+
+  <strong>Optimization passes & IR design:</strong> exploring transformation passes on modern compiler IRs, and how pass ordering and cost models affect final code quality.<br><br>
+
+  <strong>Program analysis:</strong> static and dynamic analyses that feed optimization decisions — aliasing, dependence, and profile-guided techniques.<br><br>
+
+  <strong>Code generation & performance:</strong> bridging the gap between high-level language abstractions and low-level hardware features, with an eye toward vectorization, memory-hierarchy behavior, and specialized accelerators.<br><br>
+
+  Alongside compilers, I've also worked on problems in signal processing, machine learning, and quantum information — each has shaped how I think about "optimization" at different layers of the stack.<br><br>
 </p>
         </article>
       </section>
@@ -161,12 +165,6 @@ const work = await Promise.all(
             <Link href={`mailto:${SITE.EMAIL}`} aria-label={`Email ${SITE.NAME}`}>
               {SITE.EMAIL}
             </Link>
-          </li>
-          <span>
-          {`/`}
-        </span>
-          <li>
-            wechat:a1826962329
           </li>
         </ul>
       </section>

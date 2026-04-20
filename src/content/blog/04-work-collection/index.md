@@ -1,5 +1,5 @@
 ---
-title: "Xi'an Jiaotong University"
+title: "HPLC Analysis via Deep Learning"
 description: " Analysis of Mixture Composition through Peak Area and Position Calculation"
 date: "Sept 1 2024"
 ---

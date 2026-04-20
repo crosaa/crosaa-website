@@ -2,7 +2,7 @@ import type { Site, Metadata, Socials } from "@types";
 
 export const SITE: Site = {
   NAME: "Crosaa",
-  EMAIL: "cuizhuo@mail.ustc.edu.cn",
+  EMAIL: "crosaa263@gmail.com",
   NUM_POSTS_ON_HOMEPAGE: 4,
   NUM_WORKS_ON_HOMEPAGE: 4,
   NUM_PROJECTS_ON_HOMEPAGE: 4,
@@ -10,7 +10,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Home",
-  DESCRIPTION: "Astro Nano is a minimal and lightweight blog and portfolio.",
+  DESCRIPTION: "Personal page of Zhuo Cui — researcher interested in compiler optimization.",
 };
 
 export const BLOG: Metadata = {
